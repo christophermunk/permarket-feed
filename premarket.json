@@ -1,0 +1,7 @@
+[
+  {"ticker": "ALEX", "pre_pct": 38.2, "volume": 1200000, "avgVolume": 400000},
+  {"ticker": "ATMV", "pre_pct": 33.1, "volume": 900000, "avgVolume": 50000},
+  {"ticker": "PRAX", "pre_pct": 28.4, "volume": 500000, "avgVolume": 200000},
+  {"ticker": "SMX", "pre_pct": 22.0, "volume": 300000, "avgVolume": 10000},
+  {"ticker": "XYZ", "pre_pct": 18.5, "volume": 10000, "avgVolume": 8000}
+]
